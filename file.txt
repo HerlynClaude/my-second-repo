@@ -1,3 +1,0 @@
-My new file
-My new file is again there
-I added this line in the update-file branch.
